@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  /* Brand */
+  --yellow:#FFD02F;
+  --yellow-dark:#F0C000;
+  --black:#050505;
+  --white:#FFFFFF;
+
+  /* Grays — same as api-frontend */
+  --gray-50:#F8F8F6;
+  --gray-100:#F0EFEB;
+  --gray-200:#E2E1DB;
+  --gray-400:#9B9A94;
+  --gray-600:#5C5B56;
+  --gray-800:#2C2B27;
+  --gray-900:#111110;
+
+  /* Status */
+  --red:#DC2626;
+  --red-light:#FEE2E2;
+  --green-100:#DCFCE7;
+  --green-600:#16A34A;
+  --green-700:#15803D;
+  --amber:#F59E0B;
+  --amber-dark:#D97706;
+
+  /* Layout */
+  --sidebar-w:240px;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 1px 3px rgba(0,0,0,0.07),0 4px 16px rgba(0,0,0,0.06);
+  --shadow-lg:0 8px 32px rgba(0,0,0,0.12);
+  --font-display:'Syne',sans-serif;
+  --font-body:'DM Sans',sans-serif;
+}
+
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--gray-50);color:var(--black);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+input,textarea,select{font-family:inherit}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--gray-100)}::-webkit-scrollbar-thumb{background:var(--gray-400);border-radius:3px}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slideUp{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+@keyframes slideIn{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@keyframes fadeUp{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
